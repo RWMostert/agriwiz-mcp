@@ -1,0 +1,11 @@
+# Don't include these in npm package
+.env
+.env.*
+venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+.DS_Store
+test_*.py
+*.docx

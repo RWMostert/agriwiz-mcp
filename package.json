@@ -1,0 +1,31 @@
+{
+  "name": "agriwiz-mcp-server",
+  "version": "1.0.0",
+  "description": "Model Context Protocol server for accessing the Agriwiz API",
+  "type": "module",
+  "bin": {
+    "agriwiz-mcp-server": "./bin/agriwiz-mcp-server.js"
+  },
+  "scripts": {
+    "postinstall": "python3 -m pip install --user -q httpx python-dotenv || python -m pip install --user -q httpx python-dotenv"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agriwiz",
+    "agriculture",
+    "api"
+  ],
+  "author": "Rayno Mostert",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/RWMostert/agriwiz-mcp.git"
+  },
+  "files": [
+    "agriwiz_mcp_server.py",
+    "bin/agriwiz-mcp-server.js",
+    "requirements.txt",
+    "README.md"
+  ]
+}
